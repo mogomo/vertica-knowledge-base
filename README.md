@@ -1,10 +1,8 @@
 # Awesome Vertica Publications
 
-A curated, categorized index of publications about the **Vertica analytic database** (Rocket Software, formerly OpenText / Micro Focus / HPE). Each publication appears once, under a single primary category, with a detailed description, key facts and links to source code where available.
+A curated, categorized index of publications about the **Vertica analytic database** from Rocket Software. Each publication appears once, under a single primary category, with a detailed description, key facts and links to source code where available.
 
 The list is written to be easy for people and AI models to search: every entry has the same fields, consistent keywords, and a machine-readable index at the end.
-
-> Status: draft. Current scope: video publications from the YouTube channel of Moshe (Mo) Goldberg. Articles, blog posts, GitHub projects and talks by others will be added in later revisions.
 
 ---
 
